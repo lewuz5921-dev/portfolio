@@ -86,7 +86,7 @@ export const procurementDashboard: CaseStudy = {
       id: 'architecture',
       title: '05 数据分层与技术架构',
       blocks: [
-        { type: 'paragraph', text: '前端独立完成后，数据层做了显式分层，目的是让这个项目能平滑接上真实后端，而不是停留在 demo 形态。' },
+        { type: 'paragraph', text: '前端独立完成后，数据层做了显式分层，目的是让这个项目能平滑接上真实后端，而不是停留在静态原型。' },
         { type: 'table', headers: ['层', '内容', '可替换性'], rows: [
           ['原始层', 'PR / 询价 / 订单 / 验收 四张明细表', '可直接替换为 ERP 或数仓视图'],
           ['指标层', '20+ 指标的聚合计算函数（含口径定义）', '前后端共用同一套计算逻辑'],

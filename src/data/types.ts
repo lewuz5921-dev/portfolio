@@ -51,6 +51,5 @@ export type CaseStudy = {
   timeline: TimelineItem[];
   sections: CaseStudySection[];
   prototypeScreens: PrototypeScreen[];
-  demoUrl?: string;   // 在线体验地址
   repoUrl?: string;   // 源码地址
 };

@@ -85,20 +85,13 @@ export default function CaseStudyDetail({ cs, images }: { cs: CaseStudy; images:
           ))}
         </div>
 
-        {/* 可验证入口 */}
-        {(cs.demoUrl || cs.repoUrl) && (
+        {/* 代码入口 */}
+        {cs.repoUrl && (
           <div className="mt-6 flex flex-wrap items-center gap-3">
-            {cs.demoUrl && (
-              <a href={cs.demoUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
-                在线体验 ↗
-              </a>
-            )}
-            {cs.repoUrl && (
-              <a href={cs.repoUrl} target="_blank" rel="noopener noreferrer" className="btn-ghost">
-                源码 ↗
-              </a>
-            )}
-            <span className="text-xs text-muted">不是截图，可以直接点开用</span>
+            <a href={cs.repoUrl} target="_blank" rel="noopener noreferrer" className="btn-primary">
+              查看 GitHub 源码 ↗
+            </a>
+            <span className="text-xs text-muted">完整代码与提交记录都在仓库里</span>
           </div>
         )}
       </header>

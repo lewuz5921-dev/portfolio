@@ -10,7 +10,7 @@ import { trafficHorse } from './cases/traffic-horse';
 
 export type { CaseStudy, CaseStudySection, SectionBlock, PrototypeScreen, TimelineItem, MetricItem } from './types';
 
-// 排序原则：优先展示「可在线验证 + 有真实数据」的作品，
+// 排序原则：优先展示「有真实数据 + 有公开源码」的作品，
 // 让招聘方第一眼看到的是能跑起来的东西，而不是方案稿。
 export const caseStudies: CaseStudy[] = [
   procurementDashboard,

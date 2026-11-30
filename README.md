@@ -17,7 +17,7 @@ src/
 │   ├── page.tsx             # 首页（定位 / 关键数字 / 精选项目 / 经历 / 能力 / 技能 / 教育）
 │   ├── about/               # 关于我（能力与证据 / 经历 / 方法论 / 技能栈）
 │   ├── contact/             # 联系 + 简历下载
-│   ├── work/page.tsx        # 作品列表（分「可在线体验」与「方案与设计」两组）+ 分析报告入口
+│   ├── work/page.tsx        # 作品列表（分「独立作品」与「实习项目」两组）
 │   └── work/[slug]/         # Case Study 详情页（由 data 自动生成）
 ├── components/              # Navbar / Footer / CaseStudyDetail / Reveal 等
 ├── data/
@@ -28,7 +28,6 @@ src/
 
 public/
 ├── resume.pdf               # 「下载简历」按钮指向的文件
-├── reports/xiaohongshu.html # 独立分析报告页（自包含单文件）
 └── uploads/                 # 案例配图
 ```
 
@@ -42,7 +41,7 @@ public/
 
 1. 在 `src/data/cases/` 新建 `xxx.ts`，导出一个 `CaseStudy` 对象（字段见 `src/data/types.ts`）
 2. 在 `src/data/index.ts` 里 import 并加入 `caseStudies`
-3. 有在线 Demo 就填 `demoUrl`，有源码填 `repoUrl` —— 首页和详情页会自动出现「在线 Demo ↗」「源码 ↗」按钮
+3. 有公开仓库就填 `repoUrl`（如 `https://github.com/lewuz5921-dev/xxx`）—— 首页、作品列表页和详情页会自动出现「GitHub 源码 ↗」按钮；没有仓库就不填，不会出现空入口
 4. 有配图就把图片放 `public/uploads/`，并在 `src/data/caseImages.ts` 里加映射
 
 **换简历** → 直接覆盖 `public/resume.pdf`（保持文件名不变，无需改代码）

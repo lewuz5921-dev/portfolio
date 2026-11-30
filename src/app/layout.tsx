@@ -9,7 +9,7 @@ import PageTransition from '@/components/PageTransition';
 export const metadata: Metadata = {
   title: '罗雨辰 · 产品经理作品集',
   description:
-    '2027 届产品经理求职作品集 — AI 产品 / 数据产品方向。采购数据看板、词境 LexiLoop、App Review Insights 等 8 个完整 Case Study，多数可在线体验。',
+    '2027 届产品经理求职作品集 — AI 产品 / 数据产品方向。采购数据看板、词境 LexiLoop、App Review Insights 等 8 个完整 Case Study，公开源码的项目可在 GitHub 查看。',
   keywords: ['罗雨辰', '产品经理', '作品集', 'AI 产品', '数据产品', '2027 届'],
   authors: [{ name: '罗雨辰' }],
   openGraph: {

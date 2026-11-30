@@ -5,7 +5,6 @@ import { asset } from '@/lib/asset';
 import Reveal from '@/components/Reveal';
 
 export default function HomePage() {
-  const demoCount = caseStudies.filter((c) => c.demoUrl).length;
   return (
     <>
       {/* Hero */}
@@ -61,7 +60,7 @@ export default function HomePage() {
               <h2 className="text-sm font-semibold uppercase tracking-wider text-muted">精选项目</h2>
               <p className="mt-2 text-sm text-muted">
                 共 {caseStudies.length} 个 Case Study，每个都写了需求怎么来的、方案为什么这么定。
-                {demoCount > 0 ? `其中 ${demoCount} 个可以直接点开体验，其余都放了源码。` : '有源码的作品都放了仓库链接。'}
+                公开代码的都挂了 GitHub 仓库。
               </p>
             </div>
             <Link href="/work" className="shrink-0 text-sm text-accent-600 hover:underline dark:text-accent-400">
@@ -86,11 +85,6 @@ export default function HomePage() {
                         {c.category}
                       </span>
                       <span>· {c.period}</span>
-                      {c.status.includes('在线') && (
-                        <span className="rounded-full bg-emerald-500/10 px-2 py-0.5 text-[11px] font-medium text-emerald-600 dark:text-emerald-400">
-                          可在线体验
-                        </span>
-                      )}
                     </div>
                     <h3 className="mt-2.5 text-base font-semibold leading-snug group-hover:text-accent-600 dark:group-hover:text-accent-400">
                       {c.title}
@@ -102,16 +96,6 @@ export default function HomePage() {
                   <Link href={`/work/${c.slug}`} className="font-medium text-accent-600 dark:text-accent-400">
                     看方案 →
                   </Link>
-                  {c.demoUrl && (
-                    <a
-                      href={c.demoUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-muted transition hover:text-accent-600 dark:hover:text-accent-400"
-                    >
-                      在线 Demo ↗
-                    </a>
-                  )}
                   {c.repoUrl && (
                     <a
                       href={c.repoUrl}
@@ -119,7 +103,7 @@ export default function HomePage() {
                       rel="noopener noreferrer"
                       className="text-muted transition hover:text-accent-600 dark:hover:text-accent-400"
                     >
-                      源码 ↗
+                      GitHub 源码 ↗
                     </a>
                   )}
                 </div>

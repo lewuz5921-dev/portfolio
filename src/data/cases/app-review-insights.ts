@@ -8,12 +8,11 @@ export const appReviewInsights: CaseStudy = {
   role: '产品策划（流程设计 / Prompt 设计 / 前端开发 / 部署）',
   period: '2026.07',
   platform: 'Web App · 单文件前端 + Netlify 函数代理',
-  status: '已上线 · 可在线体验',
+  status: '已上线',
   cover: { hue: '#F59E0B', emoji: '🔍' },
   summary:
     '把「读几千条 App Store 评论 → 找出真需求 → 写成 PRD → 产出测试用例」这条原本要花几天的链路做成自动化工作流：评论采集、去重清洗、AI 语义分类、洞察聚合、PRD 生成、测试用例生成，最后用可追溯链把每条需求逐条钉回原始评论。',
   tags: ['AI Agent', 'Prompt 工程', 'PRD 自动化', '可追溯性', '多模型适配'],
-  demoUrl: 'https://review-pilot-9.netlify.app',
   metrics: [
     { label: '自动化步骤', value: '8', note: '采集 → 验证全链路' },
     { label: '接入模型', value: '4', note: 'DeepSeek / 通义 / OpenAI / Gemini' },
