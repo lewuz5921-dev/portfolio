@@ -18,7 +18,7 @@ export default function WorkPage() {
             {caseStudies.length} 个完整 Case Study，覆盖 AI 产品、数据产品与用户增长活动。
             每个都写了需求怎么来的、方案为什么这么定、哪里做错了。
             <span className="mt-2 block text-muted">
-              标了「在线 Demo」的可以直接点进去用，不是截图。
+              有 Demo 或源码的都放了入口，可以自己验证，不用只看截图。
             </span>
           </p>
         </header>

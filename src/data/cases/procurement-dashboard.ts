@@ -8,12 +8,11 @@ export const procurementDashboard: CaseStudy = {
   role: '产品经理（需求梳理 / 指标设计 / 规则引擎 / AI 问数 / 前端开发）',
   period: '2026.09',
   platform: 'Web App · Vue3 + ECharts + DeepSeek',
-  status: '已上线 · 可在线体验',
+  status: '已上线 · 源码可运行',
   cover: { hue: '#0EA5E9', emoji: '📦' },
   summary:
     '面向采购「数据分散、异常靠人盯」的痛点，独立完成需求梳理 → 指标设计 → 开发上线全流程，覆盖 PR → 寻源 → 订单 → 验收全链路 20+ 核心指标；用规则引擎把异常预警做成可追溯，用 Function Calling 把自然语言问数做成不产生幻觉。',
   tags: ['数据产品', '指标体系', '规则引擎', 'Function Calling', '可解释性', 'Vue3'],
-  demoUrl: 'https://28be4b6812fa4504a05b91cd73b03cb4.app.workbuddy.link/',
   repoUrl: 'https://github.com/lewuz5921-dev/procurement-dashboard',
   metrics: [
     { label: '核心指标', value: '20+', note: 'OTD / TCO / 成本节约率等' },

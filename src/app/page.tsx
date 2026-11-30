@@ -5,6 +5,7 @@ import { asset } from '@/lib/asset';
 import Reveal from '@/components/Reveal';
 
 export default function HomePage() {
+  const demoCount = caseStudies.filter((c) => c.demoUrl).length;
   return (
     <>
       {/* Hero */}
@@ -59,7 +60,8 @@ export default function HomePage() {
             <div>
               <h2 className="text-sm font-semibold uppercase tracking-wider text-muted">精选项目</h2>
               <p className="mt-2 text-sm text-muted">
-                共 {caseStudies.length} 个 Case Study。前 3 个有在线 Demo，可以直接点进去用。
+                共 {caseStudies.length} 个 Case Study，每个都写了需求怎么来的、方案为什么这么定。
+                {demoCount > 0 ? `其中 ${demoCount} 个可以直接点开体验。` : '有源码的作品都放了仓库链接。'}
               </p>
             </div>
             <Link href="/work" className="shrink-0 text-sm text-accent-600 hover:underline dark:text-accent-400">

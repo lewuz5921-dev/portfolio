@@ -13,7 +13,6 @@ export const lexiLoop: CaseStudy = {
   summary:
     '针对「背了忘、忘了背」的死循环，设计「生词筛选 → AI 生成情境短文 → 语境完形挑战 → 温故知新重验」的四轮闭环，并用「答错扣回生词池」机制让「已掌握」不再只是用户的主观错觉。独立完成从需求到上线运营，上线一周 50+ 注册、次日留存 35%、单词掌握率 72%。',
   tags: ['AI 教育', '学习机制设计', 'Prompt 工程', 'Supabase', '0→1 独立开发'],
-  demoUrl: 'https://3651f397c9584fb1b6b302994a2cd51d.app.workbuddy.link/',
   repoUrl: 'https://github.com/lewuz5921-dev/lexiloop',
   metrics: [
     { label: '上线一周注册', value: '50+', note: '冷启动，无投放' },
