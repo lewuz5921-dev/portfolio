@@ -6,8 +6,10 @@ import Reveal from '@/components/Reveal';
 export const metadata = { title: '项目作品 · 罗雨辰' };
 
 export default function WorkPage() {
-  const live = caseStudies.filter((c) => c.demoUrl);
-  const rest = caseStudies.filter((c) => !c.demoUrl);
+  // 按「是否真的跑起来过」分组，而不是只看有没有外链 Demo
+  const isLive = (s: string) => /上线|在用|可运行/.test(s);
+  const live = caseStudies.filter((c) => isLive(c.status));
+  const rest = caseStudies.filter((c) => !isLive(c.status));
 
   return (
     <div className="container-prose py-14">
@@ -24,7 +26,7 @@ export default function WorkPage() {
         </header>
       </Reveal>
 
-      <WorkGroup title="可在线体验" hint="有真实可跑的 Demo 或已上线运营" items={live} />
+      <WorkGroup title="已上线 / 可运行" hint="有线上部署、正在使用，或源码可直接跑通" items={live} />
       <WorkGroup title="方案与设计" hint="需求分析与产品设计阶段的完整产出" items={rest} />
 
       {/* 分析报告（独立页面） */}
