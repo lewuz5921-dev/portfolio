@@ -6,10 +6,10 @@ import Reveal from '@/components/Reveal';
 export const metadata = { title: '项目作品 · 罗雨辰' };
 
 export default function WorkPage() {
-  // 按「是否真的跑起来过」分组，而不是只看有没有外链 Demo
-  const isLive = (s: string) => /上线|在用|可运行/.test(s);
-  const live = caseStudies.filter((c) => isLive(c.status));
-  const rest = caseStudies.filter((c) => !isLive(c.status));
+  // 按「自己做的」与「公司里做的」分组，招聘方一眼能分清验证方式
+  const isInternship = (c: (typeof caseStudies)[number]) => c.role.includes('实习生');
+  const independent = caseStudies.filter((c) => !isInternship(c));
+  const internship = caseStudies.filter(isInternship);
 
   return (
     <div className="container-prose py-14">
@@ -26,8 +26,8 @@ export default function WorkPage() {
         </header>
       </Reveal>
 
-      <WorkGroup title="已上线 / 可运行" hint="有线上部署、正在使用，或源码可直接跑通" items={live} />
-      <WorkGroup title="方案与设计" hint="需求分析与产品设计阶段的完整产出" items={rest} />
+      <WorkGroup title="独立作品" hint="自己从需求做到上线，源码与 Demo 可验证" items={independent} />
+      <WorkGroup title="实习项目" hint="在亚信科技（中国移动重庆）实习期间落地上线" items={internship} />
 
       {/* 分析报告（独立页面） */}
       <section>
